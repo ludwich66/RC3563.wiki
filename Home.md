@@ -24,7 +24,7 @@ Lipo 1000 mA/h
 
 
 # Menu:<br>
-Factory Reset Setting is Chinese
+Factory Reset Settings are Chinese as Base
 <br>
  <-Sub-Menu | Chinese Menu | Englisch Menu | Sub-Menu—>
 -- | -- | -- | --
