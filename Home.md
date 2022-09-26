@@ -28,8 +28,8 @@ or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
 <br>
 | <-Sub-Menu | Chinese Menu | Englisch Menu | Sub-Menu—>|
 |-- | -- | -- | --|
-|  |1. 校准<br><img width="308" alt="image" src="https://user-images.githubusercontent.com/12202733/192352852-f2b30c90-9458-48e1-b8f4-9a260899a825.png">| 1. Cal_R | Calibration (R)<br> 20MΩ: OL<br><br>OK Cancel|
-|  |<img width="303" alt="image" src="https://user-images.githubusercontent.com/12202733/192353322-8b70b511-cc19-49b5-aac3-cd0e73bd2c5f.png">| 2. Cal_V | Calibration (V)<br> 20V: 00.000V<br><br>OK   Cancel|
+|  |1. 校准电?  <br><img width="308" alt="image" src="https://user-images.githubusercontent.com/12202733/192352852-f2b30c90-9458-48e1-b8f4-9a260899a825.png">| 1. Cal_R | Calibration (R)<br> 20MΩ: OL<br><br>OK Cancel|
+|  |2. 校准电压<br><img width="303" alt="image" src="https://user-images.githubusercontent.com/12202733/192353322-8b70b511-cc19-49b5-aac3-cd0e73bd2c5f.png">| 2. Cal_V | Calibration (V)<br> 20V: 00.000V<br><br>OK   Cancel|
 |  | V10.2 | 3. Reserved|<br><br><br><br> |
 |  |4. 出厂设置<br><img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192357341-0fe02716-2c72-4d21-92ee-65a71ac7ed5b.png">| 4. Factory Reset | Factory Reset<br><br><br>YES   NO|
 |  |5. 关于RC3563 <br><img width="342" alt="image" src="https://user-images.githubusercontent.com/12202733/192353589-d0e17d7d-7a2b-4b07-a531-aa4ea4f71130.png">| 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit|
