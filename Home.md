@@ -35,7 +35,7 @@ or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
 |  |5. 关于RC3563 <br><img width="342" alt="image" src="https://user-images.githubusercontent.com/12202733/192353589-d0e17d7d-7a2b-4b07-a531-aa4ea4f71130.png">| 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit|
 |语言设置<br><br><br>中文   英文|6.语言设置<br><img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English|
 |  |7.串口设置<br>  <img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192354008-fede0594-d199-4cab-983f-5498966f5785.png">| 7. Serial Port | Serial Port<br><br><br>   ON   OFF|
-|  |<img width="357" alt="image" src="https://user-images.githubusercontent.com/12202733/192354195-ca14cab6-c31b-4344-be15-a83c78edc9aa.png">| 8. Quit |  |
+|  |8.退出<br><img width="357" alt="image" src="https://user-images.githubusercontent.com/12202733/192354195-ca14cab6-c31b-4344-be15-a83c78edc9aa.png">| 8. Quit |  |
 
 # Software
 Github Links:<br>
