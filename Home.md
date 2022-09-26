@@ -7,10 +7,10 @@ Welcome to the RC3563 wiki!
 |--|--|--|
 |Measurement|AC Resistance|DC Voltage|
 |Accuracy|Resistance 0,5%| Voltage 0,5%|
-|Range|1µΩ - 200Ω| 1mV - 100V DC|
+|Range|1 µΩ - 200 Ω| 1 mV - 100 V DC|
 |Ranges|6|3|
 |AutoOffTimer|10 Min.|10 Min.|
-|Frequence|1Khz|1Khz|
+|Frequence|1 Khz|1 Khz|
 |measurements per second|5/Sec.| |
 |Powering|Lipo 1000 mA/h|Load Micro-USB |
 
@@ -50,11 +50,11 @@ Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
 
-Bemessungsstrom / Spannung: 7A-125V<br>
-Betriebsgrenzspannung (AC.Vrms): 200<br>
-Widerstandsspannung (AC.V.rms) 1 minute: 1500<br>
-Isolationswiderstand (MΩ, min.) Bei dc 500v: 2000MΩ<br>
-??Kontaktwiderstand (MΩ, max.) Bei DC 1A: 10mΩ <br>
+Standard-Voltage Bemessungsstrom / Spannung: 7A-125V<br>
+Max Voltage Betriebsgrenzspannung (AC.Vrms): 200<br>
+Testvoltage Widerstandsspannung (AC.V.rms) 1 minute: 1500<br>
+Isolationresistance Isolationswiderstand (MΩ, min.) Bei dc 500v: 2000MΩ<br>
+Connector Résistance ??Kontaktwiderstand (MΩ, max.) Bei DC 1A: 10mΩ <br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
