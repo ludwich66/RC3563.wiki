@@ -8,3 +8,8 @@ Welcome to the RC3563 wiki!
 |Accuracy|Resistance 0,5%| Voltage 0,5%|
 |Range|1µΩ - 200Ω| 1mV - 100V DC|
 |Range|1µΩ - 200Ω| 1mV - 100V DC|
+
+ca. 5 measurements per second
+Resistance 6 Ranges
+Voltage 3 Ranges
+Lipo 1000 mA/h
