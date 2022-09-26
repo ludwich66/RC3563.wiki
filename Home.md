@@ -33,7 +33,7 @@ or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
   | V10.2 | 3. Reserved|<br><br><br><br> 
   |<img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192357341-0fe02716-2c72-4d21-92ee-65a71ac7ed5b.png">| 4. Factory Reset | Factory Reset<br><br><br>YES   NO
   |<img width="342" alt="image" src="https://user-images.githubusercontent.com/12202733/192353589-d0e17d7d-7a2b-4b07-a531-aa4ea4f71130.png">| 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit
-  <img width="379" alt="image" src="https://user-images.githubusercontent.com/12202733/192357702-ee75779b-1f8b-458a-bc09-4dd2b3633397.png">|中文<img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English
+中文 _ 英文|语言选择 <img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English
   |<img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192354008-fede0594-d199-4cab-983f-5498966f5785.png">| 7. Serial Port | Serial Port<br><br><br>   ON   OFF
   |<img width="357" alt="image" src="https://user-images.githubusercontent.com/12202733/192354195-ca14cab6-c31b-4344-be15-a83c78edc9aa.png">| 8. Quit |  
 
