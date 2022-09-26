@@ -58,7 +58,7 @@ Isolationswiderstand (MΩ, min.) Bei dc 500v: 2000MΩ<br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
-|Pin|Col|Funk|Clamp|
+|Con-Pin|Color|Functionk|Clamp|
 |--|--|--|--|
 |1|black|Voltage|black|
 |2|yellow|Sense|red|
