@@ -33,7 +33,7 @@ or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
   | V10.2 | 3. Reserved|<br><br><br><br> 
   |<img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192357341-0fe02716-2c72-4d21-92ee-65a71ac7ed5b.png">| 4. Factory Reset | Factory Reset<br><br><br>YES   NO
   |<img width="342" alt="image" src="https://user-images.githubusercontent.com/12202733/192353589-d0e17d7d-7a2b-4b07-a531-aa4ea4f71130.png">| 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit
-中文 _ 英文|语言选择 <img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English
+中文 _ 英文|语言变置<img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English
   |<img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192354008-fede0594-d199-4cab-983f-5498966f5785.png">| 7. Serial Port | Serial Port<br><br><br>   ON   OFF
   |<img width="357" alt="image" src="https://user-images.githubusercontent.com/12202733/192354195-ca14cab6-c31b-4344-be15-a83c78edc9aa.png">| 8. Quit |  
 
@@ -58,12 +58,13 @@ Connector Résistance ??Kontaktwiderstand (MΩ, max.) Bei DC 1A: 10mΩ <br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
-|Con-Pin|Color|Functionk|Clamp|
-|--|--|--|--|
-|1|black|Voltage|black|
-|2|yellow|Sense|red|
-|3|blue|Sense|black|
-|4|red|Voltage|red|
+|Con-Pin|Color|Function|Kelvin-Clamps|Akku-Adapter|
+|--|--|--|--|--|
+|1|black|Voltage|black|- Outer Ring|
+|2|yellow|Sense|red|+ Inner Pin|
+|3|blue|Sense|black|- Inner Pin|
+|4|red|Voltage|red|+ Outer Ring|
+
 
 ## MicroUSB<br>
 Loading and Data
