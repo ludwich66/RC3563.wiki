@@ -32,9 +32,9 @@ or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
 |  |<img width="303" alt="image" src="https://user-images.githubusercontent.com/12202733/192353322-8b70b511-cc19-49b5-aac3-cd0e73bd2c5f.png">| 2. Cal_V | Calibration (V)<br> 20V: 00.000V<br><br>OK   Cancel|
 |  | V10.2 | 3. Reserved|<br><br><br><br> |
 |  |<img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192357341-0fe02716-2c72-4d21-92ee-65a71ac7ed5b.png">| 4. Factory Reset | Factory Reset<br><br><br>YES   NO|
-|  |<img width="342" alt="image" src="https://user-images.githubusercontent.com/12202733/192353589-d0e17d7d-7a2b-4b07-a531-aa4ea4f71130.png">| 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit|
-|语言设置<br><br><br>中文   英文|语言设置<img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English|
-|  |<img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192354008-fede0594-d199-4cab-983f-5498966f5785.png">| 7. Serial Port | Serial Port<br><br><br>   ON   OFF|
+|  |5. 关于RC3563 <br><img width="342" alt="image" src="https://user-images.githubusercontent.com/12202733/192353589-d0e17d7d-7a2b-4b07-a531-aa4ea4f71130.png">| 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit|
+|语言设置<br><br><br>中文   英文|6.语言设置<br><img width="341" alt="image" src="https://user-images.githubusercontent.com/12202733/192353818-5f68dd77-b627-431a-b824-982957ba85ad.png">| 6. Language | Language <br><br><br>  Chinese  English|
+|  |7.串口设置<br>  <img width="347" alt="image" src="https://user-images.githubusercontent.com/12202733/192354008-fede0594-d199-4cab-983f-5498966f5785.png">| 7. Serial Port | Serial Port<br><br><br>   ON   OFF|
 |  |<img width="357" alt="image" src="https://user-images.githubusercontent.com/12202733/192354195-ca14cab6-c31b-4344-be15-a83c78edc9aa.png">| 8. Quit |  |
 
 # Software
