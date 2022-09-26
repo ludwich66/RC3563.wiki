@@ -24,7 +24,9 @@ Lipo 1000 mA/h
 
 
 # Menu:<br>
-Factory Reset Settings are Chinese as Base
+Factory Reset Settings are Chinese as Base<br>
+For Language ENG --> 6. --> Right Option --> Select
+or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
 <br>
  <-Sub-Menu | Chinese Menu | Englisch Menu | Sub-Menu—>
 -- | -- | -- | --
