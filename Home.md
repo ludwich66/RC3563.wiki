@@ -22,8 +22,8 @@ Welcome to the RC3563 wiki!
 | |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">| |
 
 # Menu<br>
-Factory Reset Language Settings are Chinese as Base<br>
-For ENG Language select --> 6. --> Right Option --> Select
+Factory Reset: Set Base-Language to Chinese<br>
+**For English Language select** --> 6. --> Right Option --> Select
 or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
 <br>
  <-Sub-Menu | Chinese Menu | Englisch Menu | Sub-Menu—>
