@@ -11,6 +11,9 @@ Welcome to the RC3563 wiki!
 |Ranges|6|3|
 |AutoOffTimer|10 Min.|10 Min.|
 |Frequence|1 Khz|1 Khz|
+|Current|2 mΩ /20 mΩ palette 50mA||
+|Current|200 mΩ /2 Ω palette 5mA||
+|Current|20 Ω /200 Ω palette 0,5 mA||
 |measurements per second|5/Sec.| |
 |Powering|Lipo 1000 mA/h|Load Micro-USB |
 
