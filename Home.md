@@ -53,8 +53,8 @@ Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg
 Bemessungsstrom / Spannung: 7A-125V<br>
 Betriebsgrenzspannung (AC.Vrms): 200<br>
 Widerstandsspannung (AC.V.rms) 1 minute: 1500<br>
-Isolationswiderstand (MΩ¸ min.) Bei dc 500v: 2000MΩ<br>
-??Kontaktwiderstand (MΩ¸ max.) Bei DC 1A: 10mΩ <br>
+Isolationswiderstand (MΩ, min.) Bei dc 500v: 2000MΩ<br>
+??Kontaktwiderstand (MΩ, max.) Bei DC 1A: 10mΩ <br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
