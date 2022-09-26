@@ -2,7 +2,7 @@ Welcome to the RC3563 wiki!
 
 <img width="135" alt="image" src="https://user-images.githubusercontent.com/12202733/192293606-a195189c-954f-4152-a63a-6905e5e9c051.png">
 
-# Technical Data:<br>
+# Technical Data<br>
 |-1-|-2-|-3-|
 |--|--|--|
 |Measurement|AC Resistance|DC Voltage|
@@ -15,7 +15,7 @@ Resistance 6 Ranges
 Voltage 3 Ranges
 Lipo 1000 mA/h
 
-# Buttons:<br>
+# Buttons<br>
 | |<img width="145" alt="image" src="https://user-images.githubusercontent.com/12202733/192308523-e5672442-ab11-4062-b0a9-0fe6a4507e64.png">| |
 |--|--|--|
 |<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|
@@ -23,7 +23,7 @@ Lipo 1000 mA/h
 
 
 
-# Menu:<br>
+# Menu<br>
 Factory Reset Settings are Chinese as Base<br>
 For Language ENG --> 6. --> Right Option --> Select
 or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
@@ -39,6 +39,7 @@ or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
   |   | 7. Serial Port | Serial Port<br><br><br>   ON   OFF
   |   | 8. Quit |  
 
+# Software
 
 
 
