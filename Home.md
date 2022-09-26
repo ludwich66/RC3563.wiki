@@ -9,11 +9,15 @@ Welcome to the RC3563 wiki!
 |Accuracy|Resistance 0,5%| Voltage 0,5%|
 |Range|1 µΩ - 200 Ω| 1 mV - 100 V DC|
 |Ranges|6|3|
+|Current|2 mΩ palette 50mA||
+|Current|20 mΩ palette 50mA||
+|Current|200 mΩ palette 5mA||
+|Current|2 Ω palette 5mA||
+|Current|20 Ω  palette 0,5 mA||
+|Current|200 Ω palette 0,5 mA||
 |AutoOffTimer|10 Min.|10 Min.|
 |Frequence|1 Khz|1 Khz|
-|Current|2 mΩ /20 mΩ palette 50mA||
-|Current|200 mΩ /2 Ω palette 5mA||
-|Current|20 Ω /200 Ω palette 0,5 mA||
+
 |measurements per second|5/Sec.| |
 |Powering|Lipo 1000 mA/h|Load Micro-USB |
 
