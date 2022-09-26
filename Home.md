@@ -12,17 +12,14 @@ Welcome to the RC3563 wiki!
 |AutoOffTimer|10 Min.|10 Min.|
 |Frequence|1Khz|1Khz|
 |measurements per second|5/Sec.| |
+|Powering|Lipo 1000 mA/h|Load Micro-USB |
 
-
-Lipo 1000 mA/h<br>
 
 # Buttons<br>
 | |<img width="145" alt="image" src="https://user-images.githubusercontent.com/12202733/192308523-e5672442-ab11-4062-b0a9-0fe6a4507e64.png">| |
 |--|--|--|
 |<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|
 | |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">| |
-
-
 
 # Menu<br>
 Factory Reset Language Settings are Chinese as Base<br>
@@ -48,8 +45,9 @@ Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg
 
 
 
-# Connector
-Connector GX16 4Pol<br>
+# Hardware
+
+## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
 
 Bemessungsstrom / Spannung: 7A-125V<br>
@@ -60,7 +58,7 @@ Isolationswiderstand (MΩ¸ min.) Bei dc 500v: 2000MΩ<br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
-MicroUSB<br>
+## MicroUSB<br>
 Loading and Data
 
 
