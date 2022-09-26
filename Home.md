@@ -13,3 +13,36 @@ ca. 5 measurements per second
 Resistance 6 Ranges
 Voltage 3 Ranges
 Lipo 1000 mA/h
+
+# Buttons:<br>
+| |<img width="145" alt="image" src="https://user-images.githubusercontent.com/12202733/192308523-e5672442-ab11-4062-b0a9-0fe6a4507e64.png">| |
+|--|--|--|
+|<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|
+| |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">| |
+
+
+
+# Menu:<br>
+Factory Reset Setting is Chinese
+<br>
+ <-Sub-Menu | Chinese Menu | Englisch Menu | Sub-Menu—>
+-- | -- | -- | --
+  |   | 1. Cal_R | Calibration (R)<br> 20MΩ: OL<br><br>OK Cancel
+  |   | 2. Cal_V | Calibration (V)<br> 20V: 00.000V<br><br>OK   Cancel
+  | V10.2 | 3. Reserved|<br><br><br><br> 
+  |   | 4. Factory Reset | Factory Reset<br><br><br>YES   NO
+  |   | 5. About RC3563 | RC3563<br> 2022-09-28<br> V10.2<br> Quit
+  |   | 6. Language | Language <br><br><br>  Chinese  English
+  |   | 7. Serial Port | Serial Port<br><br><br>   ON   OFF
+  |   | 8. Quit |  
+
+
+
+
+
+
+
+
+
+
+
