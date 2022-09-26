@@ -58,7 +58,7 @@ Connector Résistance ??Kontaktwiderstand (MΩ, max.) Bei DC 1A: 10mΩ <br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
-|Con-Pin|Color|Function|Kelvin-Clamps|Akku-Adapter|
+|Connector-Pin|Color|Function|Kelvin-Clamps|Akku-Adapter|
 |--|--|--|--|--|
 |1|black|Voltage|black|- Outer Ring|
 |2|yellow|Sense|red|+ Inner Pin|
