@@ -32,7 +32,7 @@ Welcome to the RC3563 wiki!
 |--|--|
 |<img width="145" alt="image" src="https://user-images.githubusercontent.com/12202733/192308523-e5672442-ab11-4062-b0a9-0fe6a4507e64.png">|Manual Range Resistance<br>AUTO, 20 mΩ, 200 mΩ, 2 Ω, 20 Ω, 200 Ω|
 |<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">|Menu-Setting<br>|
-|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|Enter / Select,<br> ShortPress = On,<br> LongPress = OFF<br>|
+|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|Enter / Select,<br> Short-Press = ON,<br> Long-Press = OFF<br>|
 |<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|Next<br>|
 |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">|Manual Range Voltage<br>AUTO, 20V, 100V |
 
