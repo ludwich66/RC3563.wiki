@@ -42,7 +42,7 @@ Welcome to the RC3563 wiki!
 
 # Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
-**For English Language select [⚙] --> [6.语言] --> [ENTER] --> [select right option [英文] --> [ENTER]**<br>
+**For English Language select [⚙] --> [6.语言] --> [ENTER] --> select right option [英文] --> [ENTER]**<br>
 or<br>
 ⚙ ➔ ➔ ➔ ➔ ➔ ⏻ ➔ ⏻ <br>
 or<br>
