@@ -65,6 +65,13 @@ Connector Résistance ??Kontaktwiderstand (MΩ, max.) Bei DC 1A: 10mΩ <br>
 <img width="601" alt="image" src="https://user-images.githubusercontent.com/12202733/192342709-3b85a3f3-ee5e-4e01-8f36-f3f61404c7ef.png">
 Q: Wolf
 
+## Probes<br>
+<img width="112" alt="image" src="https://user-images.githubusercontent.com/12202733/192489257-45cf20a2-8711-4b98-a116-34b4619118a6.png">
+<img width="317" alt="image" src="https://user-images.githubusercontent.com/12202733/192489667-8cee784e-8746-429e-8c2c-ae21721b517f.png">
+
+
+
+## PinOut<br>
 |Connector-Pin|Color|Function|Kelvin-Clamps|Akku-Adapter|
 |--|--|--|--|--|
 |1|black|Voltage|black|- Outer Ring|
