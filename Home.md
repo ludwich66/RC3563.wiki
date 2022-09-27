@@ -52,13 +52,14 @@ Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
 Software only on Baidu hosted difficult download!<br>
 <img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png">
 
+Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
+
 # Data Protokoll
 to do<br>
 <img width="98" alt="image" src="https://user-images.githubusercontent.com/12202733/192495385-841769dc-30a4-4b9b-88d0-3d72809dc9da.png">
 
 
 # Hardware
-
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
 
