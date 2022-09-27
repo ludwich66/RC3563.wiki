@@ -45,6 +45,15 @@ Factory Reset: Set Base-Language to Chinese<br>
 **For English Language select [⚙] --> [6.语言] --> [ENTER] --> select right option [英文] --> [ENTER]**<br>
 or<br>
 ⚙ ➔ ➔ ➔ ➔ ➔ ⏻ ➔ ⏻ <br>
+<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">
+<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">
+<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">
 or<br>
 see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 
