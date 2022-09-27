@@ -41,7 +41,7 @@ Factory Reset: Set Base-Language to Chinese<br>
 **For English Language select** --> 6. --> Right Option --> Select
 or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 
-| <-Sub-Menue | <img width="180" alt="image" src="https://user-images.githubusercontent.com/12202733/192513791-550c36d4-eaa3-4401-a41a-e1b288dd1bbf.png"><br>Chinese Menue | <img width="180" alt="image" src="https://user-images.githubusercontent.com/12202733/192513624-3abc5fce-a38f-4292-a810-dbfa3201c7e7.png"><br>Englisch Menue| Sub-Menu—>|
+| <-Sub-Menue | <img width="180" alt="image" src="https://user-images.githubusercontent.com/12202733/192513791-550c36d4-eaa3-4401-a41a-e1b288dd1bbf.png"><br>Chinese Menue | <img width="180" alt="image" src="https://user-images.githubusercontent.com/12202733/192513624-3abc5fce-a38f-4292-a810-dbfa3201c7e7.png"><br>Englisch Menue| Sub-Menue—>|
 |-- | -- | -- | --|
 |  |1. 校准电?  <br><img width="308" alt="image" src="https://user-images.githubusercontent.com/12202733/192352852-f2b30c90-9458-48e1-b8f4-9a260899a825.png">| 1. Cal_R | Calibration (R)<br> 20MΩ: OL<br><br>OK Cancel|
 |  |2. 校准电压<br><img width="303" alt="image" src="https://user-images.githubusercontent.com/12202733/192353322-8b70b511-cc19-49b5-aac3-cd0e73bd2c5f.png">| 2. Cal_V | Calibration (V)<br> 20V: 00.000V<br><br>OK   Cancel|
