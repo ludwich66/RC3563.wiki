@@ -108,6 +108,9 @@ Q: Wolf
 ## MicroUSB<br>
 5v Loading and Data
 
+## Reference-Resistance-Table<br>
+https://github.com/ludwich66/RC3563/wiki/Reference-Resistance
+
 ## Questions - Please help!<br>
 1. Are there problems when measuring inductances (coils) with induction voltage?
 
