@@ -28,18 +28,20 @@ Welcome to the RC3563 wiki!
 |<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|
 | |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">| |
 
-<img width="145" alt="image" src="https://user-images.githubusercontent.com/12202733/192308523-e5672442-ab11-4062-b0a9-0fe6a4507e64.png">Manual Range Resistance<br>
-<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">Menu-Setting<br>
-<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">Enter / Select, ShortPress = On, LongPress = OFF<br>
-<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">Next<br>
-<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">Manual Range Voltage<br> 
+| |Description|
+|--|--|
+|<img width="145" alt="image" src="https://user-images.githubusercontent.com/12202733/192308523-e5672442-ab11-4062-b0a9-0fe6a4507e64.png">|Manual Range Resistance<br>AUTO, 20 mΩ, 200 mΩ, 2 Ω, 20 Ω, 200 Ω|
+|<img width="142" alt="image" src="https://user-images.githubusercontent.com/12202733/192308702-5c9b8678-f79a-4b8c-8689-0e9fbee72495.png">|Menu-Setting<br>|
+|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192308852-eaf187ae-1e18-4785-8ad3-5fae90e49ad4.png">|Enter / Select,<br> ShortPress = On,<br> LongPress = OFF<br>|
+|<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|Next<br>|
+|<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">|Manual Range Voltage<br>AUTO, 20V, 100V |
 
-# Menu<br>
+# Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
 **For English Language select** --> 6. --> Right Option --> Select
 or see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0
 <br>
-| <-Sub-Menu | Chinese Menu | Englisch Menu | Sub-Menu—>|
+| <-Sub-Menue | Chinese Menu | Englisch Menue | Sub-Menu—>|
 |-- | -- | -- | --|
 |  |1. 校准电?  <br><img width="308" alt="image" src="https://user-images.githubusercontent.com/12202733/192352852-f2b30c90-9458-48e1-b8f4-9a260899a825.png">| 1. Cal_R | Calibration (R)<br> 20MΩ: OL<br><br>OK Cancel|
 |  |2. 校准电压<br><img width="303" alt="image" src="https://user-images.githubusercontent.com/12202733/192353322-8b70b511-cc19-49b5-aac3-cd0e73bd2c5f.png">| 2. Cal_V | Calibration (V)<br> 20V: 00.000V<br><br>OK   Cancel|
