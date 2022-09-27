@@ -19,6 +19,7 @@ Welcome to the RC3563 wiki!
 |Frequency|1 Khz|1 Khz|
 |Measurements|5/Sec.| |
 |Powering|Load Micro-USB|Lipo 1000 mA/h|
+|USB2SER|SiLabs CP210x| |
 
 
 # Buttons<br>
@@ -51,6 +52,8 @@ Software Python: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd
 Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
 Software only on Baidu hosted difficult download!<br>
 <img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png">
+
+USB-Driver: SiliconLabs CP210x USB to UART Bridge
 
 Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
 
