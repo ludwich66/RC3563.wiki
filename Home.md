@@ -17,7 +17,6 @@ Welcome to the RC3563 wiki!
 |Current|200 Ω @ 0,5 mA||
 |AutoOffTimer|10 Min.|10 Min.|
 |Frequence|1 Khz|1 Khz|
-
 |measurements per second|5/Sec.| |
 |Powering|Lipo 1000 mA/h|Load Micro-USB |
 
