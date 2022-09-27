@@ -19,6 +19,8 @@ Welcome to the RC3563 wiki!
 |Frequency|1 kHz||
 |Measurements|5/Sec.|Real 4-6!!|
 |Powering|Load Micro-USB|Lipo 1000 mA/h|
+|Stand-by-Time||Max. Storagetime|
+|Typical Usage Time||Full to Bat. low|
 |USB2SER|SiLabs CP210x| |
 
 
