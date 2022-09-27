@@ -76,8 +76,7 @@ Q: Wolf
 <img width="373" alt="image" src="https://user-images.githubusercontent.com/12202733/192490433-4771528f-4f15-4ab2-ab61-f90940b7d449.png">
 <img width="312" alt="image" src="https://user-images.githubusercontent.com/12202733/192490613-fa660de9-59b1-413b-851f-412309f71e91.png">
 <img width="217" alt="image" src="https://user-images.githubusercontent.com/12202733/192492020-f0578afc-b2a3-4475-a087-aca3804f1164.png">
-
-
+<img width="203" alt="image" src="https://user-images.githubusercontent.com/12202733/192492182-f8d4655c-2f0f-4fc4-bb54-dcfe9e2050ff.png">
 
 ## PinOut<br>
 |Connector-Pin|Color|Function|Kelvin-Clamps|Akku-Adapter|
@@ -86,7 +85,6 @@ Q: Wolf
 |2|yellow|Sense|red|+ Inner Pin|
 |3|blue|Sense|black|- Inner Pin|
 |4|red|Voltage|red|+ Outer Ring|
-
 
 ## MicroUSB<br>
 Loading and Data
