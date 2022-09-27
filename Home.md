@@ -86,8 +86,10 @@ Q: Wolf
 |4|red|Voltage|red|+ Outer Ring|
 
 ## MicroUSB<br>
-Loading and Data
+5v Loading and Data
 
+## Questions - Please help!<br>
+1. Are there problems when measuring inductances (coils) with induction voltage?
 
 
 
