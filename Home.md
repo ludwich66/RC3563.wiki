@@ -23,7 +23,7 @@ Welcome to the RC3563 wiki!
 |Powering|Load Micro-USB|Lipo 1000 mA/h|
 |Stand-by-Time|tofeed|Max. Storagetime|
 |Typical Usage Time|tofeed|Full to Bat. low|
-|USB2SER|should be: SiLabs CP210x|my is: CH340|
+|USB2SER|~~should be: SiLabs CP210x~~|my is: CH340|
 
 
 # Buttons<br>
