@@ -25,9 +25,9 @@ Welcome to the RC3563 wiki!
 |Powering|Load Micro-USB|Lipo 1000 mA/h|
 |Stand-by-Time|tofeed|Max. Storagetime|
 |Typical Usage Time|tofeed|Full to Bat. low|
-|USB2SER|CH340|SiLabs CP210x|
+|USB2SER|CH340 or |SiLabs CP210x|
 |Dimmensions|L 166 x W 80  x H 28mm||
-|Weight|173.5 gr||
+|Weight|173.5 gr|
 
 
 # Buttons<br>
