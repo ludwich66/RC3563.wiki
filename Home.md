@@ -96,6 +96,9 @@ to do<br>
 
 
 # Hardware
+##Boardrevisions
+
+
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
 
