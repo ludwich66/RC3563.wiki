@@ -147,14 +147,12 @@ Q: Wolf
 
 ## Mods
 Board-Mod: Add CP210x USB2UART Chip from https://github.com/KrystianD<br>
-Missing UART-Chip on Board<br>
-<img width="30"0 alt="image" src="https://user-images.githubusercontent.com/12202733/192872762-8a09279c-930f-4d6d-851b-921b4fb4eae2.png">
-<br>
-Desolder CP210x from other Module<br>
+Missing UART-Chip on Board  / Desolder CP210x from other Module<br>
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12202733/192872762-8a09279c-930f-4d6d-851b-921b4fb4eae2.png">
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12202733/192872287-ff297e5e-dd07-4646-9f71-702619a16a0c.png">
 <br>
 Solder Chip to RC3563 Board<br>
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/12202733/192873401-d5062859-034a-47fa-b4d5-a38d20cbf2af.png">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/12202733/192873401-d5062859-034a-47fa-b4d5-a38d20cbf2af.png">
 
 
 
