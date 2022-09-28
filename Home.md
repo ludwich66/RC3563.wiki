@@ -99,13 +99,11 @@ to do<br>
 ## Boardrevisions 
 ### 20220319
 ![image](https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png)
+Softwarerevision 2022-09-28 V10.2
 
 ### 20210101
 ![image](https://user-images.githubusercontent.com/12202733/192861727-d1662377-4730-4e55-ba7f-6d54ca7b8562.png)
-
-
-
-
+Softwarerevision 2021-08-09 V8.0
 
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
