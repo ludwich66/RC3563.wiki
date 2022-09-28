@@ -88,8 +88,15 @@ More active Users on:<br>
 Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
 
 # Data Protokoll
-to do<br>
-10 Byte
+
+10 Byte  115000 <br>
+4 bits - resistance unit + overflow info - 5 = mΩ, 6 = mΩ (overflow), 9 = Ω, 10 = Ω (overflow)<br>
+4 bits - voltage overflow info, 4 = all ok, 8 = overflow<br>
+1 byte - selected resistance range - 1 = 20 mΩ, 2 = 200 mΩ, 3 = 2 Ω, 4 = 20 Ω, 5 = 200 Ω, 6 = AUTO<br>
+3 bytes - forming 3-byte integer with the resistance value<br>
+1 byte - sign value, 1 = positive, 0 = negative<br>
+1 byte - selected voltage range, 1 = 20V, 2 = 100V, 3 = AUTO<br>
+3 bytes - forming 3-byte integer with the voltage value<br>
 
 
 <img width="98" alt="image" src="https://user-images.githubusercontent.com/12202733/192495385-841769dc-30a4-4b9b-88d0-3d72809dc9da.png">
