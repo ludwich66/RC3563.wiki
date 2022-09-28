@@ -82,20 +82,19 @@ Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
 Software only on Baidu hosted difficult download!<br>
 <img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png">
 
-USB-Driver: SiliconLabs CP210x USB to UART Bridge
+USB-Driver: CH340 USB to UART Bridge or SiliconLabs CP210x USB to UART Bridge
 
 More active Users on:<br>
 Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
 
 # Data Protokoll
-
-10 Byte  115000 <br>
+10 Byte, 115000 <br>
 4 bits - resistance unit + overflow info - 5 = mΩ, 6 = mΩ (overflow), 9 = Ω, 10 = Ω (overflow)<br>
-4 bits - voltage overflow info, 4 = all ok, 8 = overflow<br>
+4 bits - voltage overflow info -  4 = all ok, 8 = overflow<br>
 1 byte - selected resistance range - 1 = 20 mΩ, 2 = 200 mΩ, 3 = 2 Ω, 4 = 20 Ω, 5 = 200 Ω, 6 = AUTO<br>
 3 bytes - forming 3-byte integer with the resistance value<br>
-1 byte - sign value, 1 = positive, 0 = negative<br>
-1 byte - selected voltage range, 1 = 20V, 2 = 100V, 3 = AUTO<br>
+1 byte - sign value - 1 = positive, 0 = negative<br>
+1 byte - selected voltage range - 1 = 20V, 2 = 100V, 3 = AUTO<br>
 3 bytes - forming 3-byte integer with the voltage value<br>
 
 
@@ -111,6 +110,7 @@ Softwarerevision 2022-09-28 V10.2
 ### 20210101
 ![image](https://user-images.githubusercontent.com/12202733/192861727-d1662377-4730-4e55-ba7f-6d54ca7b8562.png)
 Softwarerevision 2021-08-09 V8.0
+Version without USB Chip works with Hardware Mod, see Mods
 
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
@@ -144,6 +144,20 @@ Q: Wolf
 
 ## MicroUSB<br>
 5v Loading and Data
+
+## Mods
+Board-Mod: Add CP210x USB2UART Chip from https://github.com/KrystianD<br>
+Missing UART-Chip on Board
+<img width="303" alt="image" src="https://user-images.githubusercontent.com/12202733/192872762-8a09279c-930f-4d6d-851b-921b4fb4eae2.png">
+<br>
+Desolder CP210x from other Module<br>
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/12202733/192872287-ff297e5e-dd07-4646-9f71-702619a16a0c.png">
+<br>
+Solder Chip to RC3563 Board<br>
+<img width="1061" alt="image" src="https://user-images.githubusercontent.com/12202733/192873401-d5062859-034a-47fa-b4d5-a38d20cbf2af.png">
+
+
+
 
 ## Reference-Resistance-Table<br>
 https://github.com/ludwich66/RC3563/wiki/Reference-Resistance
