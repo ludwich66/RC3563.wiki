@@ -98,9 +98,10 @@ to do<br>
 # Hardware
 ## Boardrevisions 
 ### 20220319
-<img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192859916-afe91790-6000-4dbc-a545-0c4994912802.png"><
+![image](https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png)
+
 ### 20210101
-![image](https://user-images.githubusercontent.com/12202733/192860891-5a19ffe4-588d-4136-a5e5-1400e5d3151b.png)
+![image](https://user-images.githubusercontent.com/12202733/192861727-d1662377-4730-4e55-ba7f-6d54ca7b8562.png)
 
 
 
