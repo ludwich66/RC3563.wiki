@@ -44,6 +44,11 @@ Welcome to the RC3563 wiki!
 |<img width="147" alt="image" src="https://user-images.githubusercontent.com/12202733/192309044-7e756bd0-d071-4bc9-b3b5-89194a18b4d0.png">|Next<br>|
 |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">|Manual Range Voltage<br>AUTO, 20V, 100V |
 
+# Manual
+Download usable Manual English/Chinese
+<img width="103" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">
+[<img width="103" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">](URL)
+
 # Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
 ## SelectLanguage
