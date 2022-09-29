@@ -50,7 +50,7 @@ Download usable Manual in English/Chinese<br>
 
 # Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
-## SelectLanguage
+## Select Language
 To select English Language [⚙] --> [6.语言] --> [ENTER] --> select right option [英文] --> [ENTER]**<br>
 or<br>
 ![image](https://user-images.githubusercontent.com/12202733/192560081-07579bda-ff93-4c54-806a-88e77cbd25e8.png)
@@ -78,11 +78,17 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 
 # Software
 Github Links:<br>
-Python Software1: https://github.com/KrystianD/pyrc3563  //WorksFine//<br> 
-Python Software2: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
-Python Software with Excel-Plugin: https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
-
-Original Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
+Python Software 1 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
+<img width="330" alt="image" src="https://user-images.githubusercontent.com/12202733/192982829-0445cf42-aa50-4367-a092-4801207683a8.png">
+<br> 
+<br>
+Python Software  2 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
+<br> 
+<br>
+Python Software3 with Excel-Plugin: https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
+<br> 
+<br>
+Original Windwos-Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
 Software only on Baidu hosted difficult download!<br>
 <img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png">
 
