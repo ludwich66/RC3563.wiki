@@ -1,4 +1,4 @@
-Serialnumber | Capacity | Voltage | Internalresistance
+Serial-<br>Number | Capacity | Voltage | Internal-<br>Resistance
 -- | -- | -- | --
 1 | 0.8Ah | 12V | 120mΩ
 2 | 1.3Ah | 12V | 102mΩ
