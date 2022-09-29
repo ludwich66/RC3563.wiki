@@ -2,9 +2,12 @@ Welcome to the RC3563 wiki!
 
 // Battery Tester, Batterie Tester, Milliohm Meter, Internal Resistance Tester, Zellwiderstand //
 
-<img width="135" alt="image" src="https://user-images.githubusercontent.com/12202733/192293606-a195189c-954f-4152-a63a-6905e5e9c051.png"><br>
-<img src="https://user-images.githubusercontent.com/12202733/192628891-13e81cba-7321-4159-8c2d-2105e30040b9.png">
-
+<table class="tg">
+  <tr>
+    <th class="tg-031e"><img width="135" alt="image" src="https://user-images.githubusercontent.com/12202733/192293606-a195189c-954f-4152-a63a-6905e5e9c051.png"></th>
+    <th class="tg-031e"><img src="https://user-images.githubusercontent.com/12202733/192628891-13e81cba-7321-4159-8c2d-2105e30040b9.png"></th>
+  </tr>
+</table>
 
 # Technical Data<br>
 |-1-|-2-|-3-|
@@ -23,8 +26,8 @@ Welcome to the RC3563 wiki!
 |Frequency|1 kHz||
 |Measurements|~~5/Sec.~~|Real 4-6!!|
 |Powering|Load Micro-USB|Lipo 1000 mA/h|
-|Stand-by-Time|tofeed|Max. Storagetime|
-|Typical Usage Time|tofeed|Full to Bat. low|
+|Stand-by-Time|to feed|Max. Storagetime|
+|Typical Usage Time|to feed|Full to Bat. low|
 |USB2SER|CH340 or |SiLabs CP210x|
 |Dimmensions|L 166 x W 80  x H 28mm||
 |Weight|173.5 gr|
@@ -77,7 +80,7 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 |<br><br><br>-<br>|8. 退出| 8. Quit |<br><br><br>-<br>|
 
 # Software
-Github Links:<br>
+<br>
 Python Software 1 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
 <img width="330" alt="image" src="https://user-images.githubusercontent.com/12202733/192982829-0445cf42-aa50-4367-a092-4801207683a8.png">
 <br> 
@@ -98,7 +101,8 @@ More active Users on:<br>
 Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
 
 # Data Protokoll
-10 Byte, 115000 <br>
+10Byte, 115000 bps, 8/1 <br>
+protocol description:
 4 bits - resistance unit + overflow info - 5 = mΩ, 6 = mΩ (overflow), 9 = Ω, 10 = Ω (overflow)<br>
 4 bits - voltage overflow info -  4 = all ok, 8 = overflow<br>
 1 byte - selected resistance range - 1 = 20 mΩ, 2 = 200 mΩ, 3 = 2 Ω, 4 = 20 Ω, 5 = 200 Ω, 6 = AUTO<br>
