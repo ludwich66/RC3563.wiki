@@ -100,7 +100,7 @@ USB-Driver: CH340 USB to UART Bridge or SiliconLabs CP210x USB to UART Bridge
 More active Users on:<br>
 Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
 
-# Data Protokoll
+# Data Protocol
 10Byte, 115000 bps, 8/1 <br>
 protocol description:
 4 bits - resistance unit + overflow info - 5 = mΩ, 6 = mΩ (overflow), 9 = Ω, 10 = Ω (overflow)<br>
