@@ -152,13 +152,18 @@ Q: Wolf
 ## Mods
 Board-Mod: Add CP210x USB2UART Chip from https://github.com/KrystianD<br>
 <br>
-Missing UART-Chip on Board<br>
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/12202733/192872762-8a09279c-930f-4d6d-851b-921b4fb4eae2.png"><br><br>
-Desolder CP210x from other Module<br>
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/12202733/192872287-ff297e5e-dd07-4646-9f71-702619a16a0c.png">
-<br><br>
-Solder Chip to RC3563 Board<br>
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/12202733/192873401-d5062859-034a-47fa-b4d5-a38d20cbf2af.png">
+<table class="tg">
+  <tr>
+    <th class="tg-031e">Missing UART-Chip on Board<br>
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12202733/192872762-8a09279c-930f-4d6d-851b-921b4fb4eae2.png"></th>
+    <th class="tg-031e">Desolder CP210x from other Module<br>
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12202733/192872287-ff297e5e-dd07-4646-9f71-702619a16a0c.png"></th>
+  </tr>
+  <tr>
+    <td class="tg-031e" colspan="2">Solder Chip to RC3563 Board<br>
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/12202733/192873401-d5062859-034a-47fa-b4d5-a38d20cbf2af.png"></td>
+  </tr>
+</table>
 <br>
 It's done!
 
