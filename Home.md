@@ -45,7 +45,7 @@ Welcome to the RC3563 wiki!
 |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">|Manual Range Voltage<br>AUTO, 20V, 100V |
 
 # Manual
-Download usable Manual English/Chinese<br>
+Download usable Manual in English/Chinese<br>
 [<img width="103" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">](https://github.com/ludwich66/RC3563/blob/main/RC3563_Menue_Language.pdf)
 
 # Menue<br>
