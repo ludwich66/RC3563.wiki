@@ -48,11 +48,11 @@
 |<img width="144" alt="image" src="https://user-images.githubusercontent.com/12202733/192309155-ebe3a5c8-fd58-4612-b0d4-512bf8d06817.png">|Manual Range Voltage<br>AUTO, 20V, 100V |
 
 # Manual
-Download usable Manual in English/Chinese<br>
+Download usable Short-Manual in English/Chinese<br>
 [<img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">](https://github.com/ludwich66/RC3563/blob/main/RC3563_Menue_Language.pdf)
 <br>
 Chinese Manual<br>
-https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf
+https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf<br>
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/193415926-b567dda5-3a1c-431b-8065-4e5fa56ff9ea.png">
 
 
