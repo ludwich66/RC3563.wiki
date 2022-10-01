@@ -49,10 +49,12 @@
 
 # Manual
 Download usable Manual in English/Chinese<br>
-[<img width="103" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">](https://github.com/ludwich66/RC3563/blob/main/RC3563_Menue_Language.pdf)
-
-Chinese Manual
+[<img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">](https://github.com/ludwich66/RC3563/blob/main/RC3563_Menue_Language.pdf)
+<br>
+Chinese Manual<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf
+<img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/193415926-b567dda5-3a1c-431b-8065-4e5fa56ff9ea.png">
+
 
 # Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
