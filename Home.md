@@ -55,6 +55,9 @@ Chinese Manual<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf<br>
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/193415926-b567dda5-3a1c-431b-8065-4e5fa56ff9ea.png">
 
+RC3563 Bedienungsanleitung<br>
+https://github.com/ludwich66/RC3563/commit/1307564322ec14f774b0c78a1d251c8f1bb3dc37<br>
+
 
 # Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
