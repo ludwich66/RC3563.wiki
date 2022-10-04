@@ -17,8 +17,8 @@ Lade/Kommunikation Port:Micro USB
 Kommunikation Protokoll:ModBus-RTU
 Baudrate:1200 ~ 256000 einstellbar (standard: 9600)
 Netzteil:1000mAh akku
-<br>
-Yaorea
+<br><br>
+Yaorea<br>
 YR1030<br>
 YR1030+<br>
 <img width="110" alt="image" src="https://user-images.githubusercontent.com/12202733/193843033-56839b8c-1090-4fb6-8395-14c1b5b8a783.png"><br>
