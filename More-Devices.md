@@ -18,3 +18,14 @@ Kommunikation Protokoll:ModBus-RTU
 Baudrate:1200 ~ 256000 einstellbar (standard: 9600)
 Netzteil:1000mAh akku
 <br>
+Yaorea
+YR1030<br>
+YR1030+<br>
+YR1035<br>
+YR1035+<br>
+<img width="100" alt="image" src="https://user-images.githubusercontent.com/12202733/193842665-0b6ba2ca-1fd5-43d8-b49a-98e63970f54d.png"><br>
+
+YR2050<br>
+<img width="100" alt="image" src="https://user-images.githubusercontent.com/12202733/193842445-035c800f-2284-4758-8eb9-799de84bc29f.png"><br>
+
+<img width="125" alt="image" src="https://user-images.githubusercontent.com/12202733/193841470-d4e18da0-fb3f-452d-a01b-7dc2e9cb1654.png">
