@@ -106,7 +106,9 @@ Software only on Baidu hosted difficult download!<br>
 USB-Driver: CH340 USB to UART Bridge or SiliconLabs CP210x USB to UART Bridge
 
 More active Users on:<br>
-Forum Secondlifestorage https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/
+Forum Secondlifestorage<br<
+https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
+https://secondlifestorage.com/index.php?threads/ir-meter-recommendations.10361/
 
 # Data Protocol
 10Byte, 115000 bps, 8/1 <br>
