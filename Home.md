@@ -96,12 +96,11 @@ OUTPUT:<br>
 <br>
 Python Software  2 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
-<code>
-OUTPUT:<br>
-` VOLTAGE range='AUTO', 1.4253 V `<br>
-` RESISTANCE range='AUTO' 0.5228 Ω `<br>
-` VOLTAGE range='AUTO', 1.4253 V `<br>
-` RESISTANCE range='AUTO' 0.5228 Ω `<br>
+<code>OUTPUT:</code>
+<code>VOLTAGE range='AUTO', 1.4253 V</code>
+<code>RESISTANCE range='AUTO' 0.5228 Ω</code>
+VOLTAGE range='AUTO', 1.4253 V
+RESISTANCE range='AUTO' 0.5228 Ω
 </code>
 <br> 
 <br>
