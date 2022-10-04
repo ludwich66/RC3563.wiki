@@ -90,17 +90,19 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 # Software
 <br>
 Python Software 1 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
+OUTPUT:<br>
 <img width="330" alt="image" src="https://user-images.githubusercontent.com/12202733/192982829-0445cf42-aa50-4367-a092-4801207683a8.png">
 <br> 
 <br>
 Python Software  2 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
-
+<code>
+OUTPUT:<br>
 ` VOLTAGE range='AUTO', 1.4253 V `<br>
 ` RESISTANCE range='AUTO' 0.5228 Ω `<br>
 ` VOLTAGE range='AUTO', 1.4253 V `<br>
 ` RESISTANCE range='AUTO' 0.5228 Ω `<br>
-<code>xerer</code>
+</code>
 <br> 
 <br>
 Python Software3 with Excel-Plugin: https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
