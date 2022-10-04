@@ -1,5 +1,10 @@
 Serial-<br>Number | Capacity | Voltage | Internal-<br>Resistance
 -- | -- | -- | --
+18650 Lion Prot|2.4|3,6|38 mΩ
+14500/AA Alkaline|1,5|--|-- mΩ
+10440/AAA Alkaline|1,5|--|-- mΩ
+14500/AA lion|1,5|3,6|300 mΩ
+-- | -- | -- | --
 1 | 0.8Ah | 12V | 120mΩ
 2 | 1.3Ah | 12V | 102mΩ
 3 | 2.2Ah | 12V | 63.7mΩ
