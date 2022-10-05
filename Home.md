@@ -86,9 +86,8 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 |串口设置<br><br><br>ON     OFF|7. 串口设置| 7. Serial Port | Serial Port<br><br><br>   ON   OFF|
 |<br><br><br>-<br>|8. 退出| 8. Quit |<br><br><br>-<br>|
 
-# Software
-<br>
-Python Software  1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
+# Software<br>
+Python Software 1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
 <code>OUTPUT:</code><br>
 <code>VOLTAGE range='AUTO', 1.4253 V</code><br>
@@ -99,14 +98,13 @@ Python Software  1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0eb
 <br>
 Python Software 2 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
 <br>
-<code><OUTPUT:</code><br>
+<code>OUTPUT:</code><br>
 <code>python -m cli /dev/ttyUSB0</code><br>
 <code># V: 4.118, R: 0.028483 # 28.483 mΩ</code><br>
 <code># V: 4.118, R: 0.028376 # 28.376 mΩ</code><br>
 <code># V: 4.118, R: 0.028264 # 28.264 mΩ</code><br>
 <code># V: 0.000, R: info # overflow - nothing connected</code><br>
 <br>
-<img width="330" alt="image" src="https://user-images.githubusercontent.com/12202733/192982829-0445cf42-aa50-4367-a092-4801207683a8.png"><br> 
 <br>
 Python Software3 with Excel-Plugin: https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
 <br> 
