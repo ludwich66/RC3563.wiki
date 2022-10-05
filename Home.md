@@ -89,7 +89,7 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 # Software<br>
 Python Software 1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
-<code>OUTPUT:</code><br>
+<code>OUTPUT EXAMPLE:</code><br>
 <code>VOLTAGE range='AUTO', 1.4253 V</code><br>
 <code>RESISTANCE range='AUTO' 0.5228 Ω</code><br>
 <code>VOLTAGE range='AUTO', 1.4253 V</code><br>
@@ -98,7 +98,7 @@ Python Software 1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe
 <br>
 Python Software 2 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
 <br>
-<code>OUTPUT:</code><br>
+<code>OUTPUT EXAMPLE:</code><br>
 <code>python -m cli /dev/ttyUSB0</code><br>
 <code># V: 4.118, R: 0.028483 # 28.483 mΩ</code><br>
 <code># V: 4.118, R: 0.028376 # 28.376 mΩ</code><br>
