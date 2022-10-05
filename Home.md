@@ -51,11 +51,11 @@
 Download usable Short-Manual in English/Chinese<br>
 [<img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/192973228-16e3c333-4098-4533-acce-2f343870702b.png">](https://github.com/ludwich66/RC3563/blob/main/RC3563_Menue_Language.pdf)
 <br>
-Chinese Manual<br>
+RC3563 Chinese Manual<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf<br>
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/193415926-b567dda5-3a1c-431b-8065-4e5fa56ff9ea.png">
 
-RC3563 Bedienungsanleitung<br>
+RC3563 Deutsche Bedienungsanleitung<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Bedienungsanleitung_Deutsch.pdf<br>
 
 # Menue<br>
