@@ -58,7 +58,6 @@ https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf<br>
 RC3563 Bedienungsanleitung<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Bedienungsanleitung_Deutsch.pdf<br>
 
-
 # Menue<br>
 Factory Reset: Set Base-Language to Chinese<br>
 ## Select Language
@@ -99,16 +98,22 @@ Python Software  1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0eb
 <br> 
 <br>
 Python Software 2 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
-OUTPUT:<br>
-<img width="330" alt="image" src="https://user-images.githubusercontent.com/12202733/192982829-0445cf42-aa50-4367-a092-4801207683a8.png">
-<br> 
+<br>
+<code><OUTPUT:</code><br>
+<code>python -m cli /dev/ttyUSB0</code><br>
+<code># V: 4.118, R: 0.028483 # 28.483 mΩ</code><br>
+<code># V: 4.118, R: 0.028376 # 28.376 mΩ</code><br>
+<code># V: 4.118, R: 0.028264 # 28.264 mΩ</code><br>
+<code># V: 0.000, R: info # overflow - nothing connected</code><br>
+<br>
+<img width="330" alt="image" src="https://user-images.githubusercontent.com/12202733/192982829-0445cf42-aa50-4367-a092-4801207683a8.png"><br> 
 <br>
 Python Software3 with Excel-Plugin: https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
 <br> 
 <br>
 Original Windwos-Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
 Software only on Baidu hosted difficult download!<br>
-<img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png">
+<img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png"><br>
 <br> 
 USB-Driver: CH340 USB to UART Bridge or SiliconLabs CP210x USB to UART Bridge
 
