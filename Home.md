@@ -87,7 +87,8 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 |<br><br><br>-<br>|8. 退出| 8. Quit |<br><br><br>-<br>|
 
 # Software<br>
-Python Software 1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
+Python Software 1 from:<br>
+https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
 <code>OUTPUT EXAMPLE:</code><br>
 <code>VOLTAGE range='AUTO', 1.4253 V</code><br>
@@ -96,7 +97,8 @@ Python Software 1 from: https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe
 <code>RESISTANCE range='AUTO' 0.5228 Ω</code><br>
 <br> 
 <br>
-Python Software 2 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
+Python Software 2 from:<br>
+https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
 <br>
 <code>OUTPUT EXAMPLE:</code><br>
 <code>python -m cli /dev/ttyUSB0</code><br>
@@ -106,7 +108,8 @@ Python Software 2 from: https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
 <code># V: 0.000, R: info # overflow - nothing connected</code><br>
 <br>
 <br>
-Python Software3 with Excel-Plugin: https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
+Python Software3 with Excel-Plugin:<br>
+https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
 <br> 
 <br>
 Original Windwos-Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
