@@ -5,7 +5,7 @@
 <table class="tg">
   <tr>
     <th class="tg-031e"><img width="135" alt="image" src="https://user-images.githubusercontent.com/12202733/192293606-a195189c-954f-4152-a63a-6905e5e9c051.png"></th>
-    <th class="tg-031e"><img src="https://user-images.githubusercontent.com/12202733/192628891-13e81cba-7321-4159-8c2d-2105e30040b9.png"></th>
+    <th class="tg-031e">display example<br><br><img src="https://user-images.githubusercontent.com/12202733/192628891-13e81cba-7321-4159-8c2d-2105e30040b9.png"></th>
     <th class="tg-031e"><img src="https://user-images.githubusercontent.com/12202733/195085814-9e319449-1e7f-4100-9736-021dd62f2a96.png"></th>
   </tr>
   </tr>
