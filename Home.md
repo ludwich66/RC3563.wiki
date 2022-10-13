@@ -58,7 +58,7 @@ RC3563 Manual Chinese<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Manual_Chinese.pdf<br>
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/12202733/193415926-b567dda5-3a1c-431b-8065-4e5fa56ff9ea.png"><br>
 
-RC3563 Bedienungsanleitung Deutsche<br>
+RC3563 Bedienungsanleitung Deutsch<br>
 https://github.com/ludwich66/RC3563/blob/main/RC3563_Bedienungsanleitung_Deutsch.pdf<br>
 
 # Menue<br>
