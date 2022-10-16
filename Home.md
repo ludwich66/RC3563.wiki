@@ -118,7 +118,7 @@ https://secondlifestorage.com/index.php?threads/rc3563-ir-tester.8380/<br>
 Original Windwos-Software https://pan.baidu.com/s/1O5E1a_7uuZf85Olyakpweg<br>
 Software only on Baidu hosted difficult download!<br>
 <img width="374" alt="image" src="https://user-images.githubusercontent.com/12202733/192491346-285569e4-4259-486d-b9a0-3e40d8a2370a.png"><br><br>
-RC3563 / RC3562A<br>
+RC3563 / RC3562A (Version 6)<br>
 <img width="504" alt="image" src="https://user-images.githubusercontent.com/12202733/195671892-1e92d4d4-358c-4b24-8463-1535e1f15da4.png">
 <br>
 <br> 
