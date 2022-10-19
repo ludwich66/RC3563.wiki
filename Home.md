@@ -140,6 +140,11 @@ protocol description:
 1 byte - selected voltage range - 1 = 20V, 2 = 100V, 3 = AUTO<br>
 3 bytes - forming 3-byte integer with the voltage value<br>
 
+Graphical:<br>
+<img width="1085" alt="image" src="https://user-images.githubusercontent.com/12202733/196678707-7eb223c5-adbf-4da9-823d-0b34f639c14c.png">
+
+
+
 
 <img width="98" alt="image" src="https://user-images.githubusercontent.com/12202733/192495385-841769dc-30a4-4b9b-88d0-3d72809dc9da.png">
 
