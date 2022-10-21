@@ -90,7 +90,8 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 |<br><br><br>-<br>|8. 退出| 8. Quit |<br><br><br>-<br>|
 
 # Software<br>
-Python Software 1 from:<br>
+Python Software 1 from Maciej Grela:<br>
+
 https://gist.github.com/enkiusz/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
 <code>OUTPUT EXAMPLE:</code><br>
@@ -100,7 +101,7 @@ https://gist.github.com/enkiusz/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <code>RESISTANCE range='AUTO' 0.5228 Ω</code><br>
 <br> 
 <br>
-Python Software 2 from:<br>
+Python Software 2 from Krystian Dużyński:<br>
 https://github.com/KrystianD/pyrc3563  //WorksFine//<br>
 <br>
 <code>OUTPUT EXAMPLE:</code><br>
