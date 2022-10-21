@@ -1,7 +1,10 @@
+Other label:
 
+LQ1060S
+
+-----
 Tester BRT808<br>
 ![BRT808](https://user-images.githubusercontent.com/12202733/193475870-9c019802-5801-4e32-b9d9-b96264ea805d.jpg)
-
 
 -----
 YK VR1220H / ElecDemo / Voltage&Resistance Meter<br>
