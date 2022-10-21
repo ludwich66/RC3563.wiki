@@ -164,6 +164,7 @@ Version without USB Chip works with Hardware Mod, see Mods
 ![image](https://user-images.githubusercontent.com/12202733/197281705-9c81a8fc-1a0d-4112-acc3-435f281f0744.png)<br>
 LQ1060S<br>
 Softwarerevision 2019-09-12 V6.0<br>
+https://pan.baidu.com/s/1nbViqHAvJ1tpArkNFZR-Cw
 
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
