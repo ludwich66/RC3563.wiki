@@ -91,7 +91,7 @@ see YouTube Video from Ka Bi https://www.youtube.com/watch?v=LrjhJQNiZT0<br>
 
 # Software<br>
 Python Software 1 from:<br>
-https://gist.github.com/mgrela/e5e52e22e5d748645bf4d0ebe2c133dd<br>
+https://gist.github.com/enkiusz/e5e52e22e5d748645bf4d0ebe2c133dd<br>
 <br>
 <code>OUTPUT EXAMPLE:</code><br>
 <code>VOLTAGE range='AUTO', 1.4253 V</code><br>
