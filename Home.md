@@ -1,4 +1,4 @@
-# Welcome to the RC3563 / RC3562A wiki!
+# Welcome to the RC3563 / RC3562A Wiki!
 
 // Battery Tester, Batterie Tester, Milliohm Meter, Internal Resistance Tester, Zellwiderstand //
 
