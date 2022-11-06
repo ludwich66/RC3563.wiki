@@ -150,11 +150,11 @@ Graphical:<br>
 
 
 # Hardware
-## Firmware
-2022-09-28 V10.2
-2021-08-09 V8.0
-2021-01-01 V7.0
-2019-09-12 V6.0
+## Known Firmwares
+2022-09-28 V10.2<br>
+2021-08-09 V8.0<br>
+2021-01-01 V7.0<br>
+2019-09-12 V6.0<br>
 
 ## Boardrevisions 
 ### 20220319
