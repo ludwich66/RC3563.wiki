@@ -150,6 +150,12 @@ Graphical:<br>
 
 
 # Hardware
+## Firmware
+2022-09-28 V10.2
+2021-08-09 V8.0
+2021-01-01 V7.0
+2019-09-12 V6.0
+
 ## Boardrevisions 
 ### 20220319
 ![image](https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png)<br>
