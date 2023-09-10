@@ -158,19 +158,19 @@ Graphical:<br>
 
 ## Boardrevisions 
 ### 20220319
-![image](https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png)<br>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png2><br>
 Softwarerevision 2022-09-28 V10.2<br>
 
 ### 20220109
-<img width="192" alt="image" src="https://user-images.githubusercontent.com/12202733/200188226-79bd93e5-f034-478e-8a18-5e1464450f32.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12202733/200188226-79bd93e5-f034-478e-8a18-5e1464450f32.png">
 
 ### 20210101
-![image](https://user-images.githubusercontent.com/12202733/192861727-d1662377-4730-4e55-ba7f-6d54ca7b8562.png)<br>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12202733/192861727-d1662377-4730-4e55-ba7f-6d54ca7b8562.png"><br>
 Softwarerevision 2021-08-09 V8.0<br>
 Version without USB Chip works with Hardware Mod, see Mods
 
 ### 20191016
-![image](https://user-images.githubusercontent.com/12202733/197281705-9c81a8fc-1a0d-4112-acc3-435f281f0744.png)<br>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12202733/197281705-9c81a8fc-1a0d-4112-acc3-435f281f0744.png"><br>
 LQ1060S<br>
 Softwarerevision 2019-09-12 V6.0<br>
 https://pan.baidu.com/s/1nbViqHAvJ1tpArkNFZR-Cw
