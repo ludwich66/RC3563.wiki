@@ -158,7 +158,7 @@ Graphical:<br>
 
 ## Boardrevisions 
 ### 20220319
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png2><br>
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12202733/192861504-2d794ce7-ce45-4ab7-998a-31d81884e8c4.png><br>
 Softwarerevision 2022-09-28 V10.2<br>
 
 ### 20220109
