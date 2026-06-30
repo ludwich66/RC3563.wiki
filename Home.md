@@ -19,6 +19,7 @@
 |Accuracy|Resistance 0,5%| Voltage 0,5%|
 |Range|1 µΩ - 200 Ω| 1 mV - 100 V DC|
 |Ranges|6|3|
+|Current|Auto||
 |Current|20 mΩ @ 50mA||
 |Current|200 mΩ @ 5mA||
 |Current|2 Ω @ 5mA||
