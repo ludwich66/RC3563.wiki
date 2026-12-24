@@ -175,6 +175,13 @@ LQ1060S<br>
 Softwarerevision 2019-09-12 V6.0<br>
 https://pan.baidu.com/s/1nbViqHAvJ1tpArkNFZR-Cw
 
+### 20260513
+<img width="400" alt="2026PCB2_b" src="https://github.com/user-attachments/assets/98536f6c-a8fc-4f68-a26a-fbd3a51c2c1f" />
+<img width="400" alt="2026PCB1_b" src="https://github.com/user-attachments/assets/a9d8ac11-2bc3-4f6b-838b-7d6fb0d15541" /><br>
+Thanks to citobori
+ 
+
+
 ## Connector GX16 4Pol<br>
 <img width="632" alt="image" src="https://user-images.githubusercontent.com/12202733/192339487-46036c5e-5637-48af-bbdc-65ac5115d49c.png">
 
