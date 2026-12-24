@@ -151,6 +151,7 @@ Graphical:<br>
 
 # Hardware
 ## Known Firmwares
+2023-02-09 V10.2 (USB-C)
 2022-09-28 V10.2<br>
 2021-08-09 V8.0<br>
 2021-01-01 V7.0<br>
